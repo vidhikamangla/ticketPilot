@@ -14,6 +14,9 @@ import os
 
 import pytest
 
+from dotenv import load_dotenv  # noqa: E402
+
+load_dotenv()  # real key from backend/.env if present (needed for live evals)
 os.environ.setdefault("DB_PATH", "test_evals.db")
 os.environ.setdefault("GOOGLE_API_KEY", "dummy-for-offline-tests")
 
