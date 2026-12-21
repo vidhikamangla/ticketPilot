@@ -4,9 +4,9 @@
 > orders, shipments and payments, checking company policy, and executing refunds, replacements
 > and replies, but only after the rep approves.**
 
-- **Live app:** `<VERCEL_URL>` (the first load can take ~50 s while the free backend wakes up)
-- **Backend API docs:** `<RENDER_URL>/docs`
-- **MCP endpoint:** `<RENDER_URL>/mcp-server/mcp`
+- **Live app:** https://ticket-pilot-lake.vercel.app (the first load can take ~50 s while the free backend wakes up)
+- **Backend API docs:** https://ticketpilot-api-eusf.onrender.com/docs
+- **MCP endpoint:** `https://ticketpilot-api-eusf.onrender.com/mcp-server/mcp`
 - **Demo video:** `<DRIVE_LINK>`
 
 ---
